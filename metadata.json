@@ -1,0 +1,7 @@
+{
+  "name": "EstateFlow Pro",
+  "description": "A high-performance sales tracking and CRM dashboard for real estate professionals, featuring AI-powered property analysis and lead insights using Gemini.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
